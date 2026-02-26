@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: gp-project
+    env: python
+    buildCommand: "./build.sh"
+    startCommand: "cd backend && python server.py"
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.9.0
+    autoDeploy: true
