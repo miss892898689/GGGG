@@ -1,0 +1,28 @@
+.page-container {
+  padding: 24px;
+}
+
+.neo-grid {
+  display: grid;
+  gap: 24px;
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--neo-bg);
+  border-left: 2px solid var(--neo-border);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--neo-secondary);
+  border: 2px solid var(--neo-border);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--neo-primary);
+}

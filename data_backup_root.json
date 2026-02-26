@@ -1,0 +1,43 @@
+{
+  "holdings": [
+    {
+      "code": "600549",
+      "cost": 62.843,
+      "amount": 800,
+      "id": 1,
+      "created_at": "2026-02-25T06:19:06.857302"
+    },
+    {
+      "code": "002342",
+      "cost": 16.378,
+      "amount": 4500,
+      "id": 2,
+      "created_at": "2026-02-25T06:19:06.860962"
+    },
+    {
+      "code": "600722",
+      "cost": 10.165,
+      "amount": 1000,
+      "id": 3,
+      "created_at": "2026-02-25T06:19:07.165617"
+    }
+  ],
+  "holding_id_counter": 4,
+  "funds_holdings": [
+    {
+      "code": "018125",
+      "name": "永赢先进制造智选混合发起C",
+      "cost": 2.7117,
+      "amount": 2704.29,
+      "id": 7
+    },
+    {
+      "code": "008701",
+      "name": "华夏黄金ETF联接A",
+      "cost": 2.6957,
+      "amount": 1630.42,
+      "id": 8
+    }
+  ],
+  "fund_id_counter": 10
+}

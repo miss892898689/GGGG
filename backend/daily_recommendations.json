@@ -1,0 +1,841 @@
+{
+  "date": "2026-02-26",
+  "update_time": "15:00:08",
+  "real_active": [
+    {
+      "code": "002541",
+      "name": "鸿路钢构",
+      "price": 25.06,
+      "change_percent": 9.34,
+      "amplitude": 7.98,
+      "pe_ttm": 26.13,
+      "pb": 1.81,
+      "turnover_rate": 4.81,
+      "net_inflow": 43082640.0,
+      "industry": "专业工程",
+      "passed": true,
+      "score": 85,
+      "risk_level": "低风险",
+      "recommendation_reason": "估值合理 | 主力资金大幅流入 | 趋势确立 | 日振幅8.0% (活跃)",
+      "advice": {
+        "target_price_range": "26.31 - 28.82",
+        "position_suggest": "30%",
+        "holding_period": "中线 (1-3周)"
+      },
+      "concept": "专业工程",
+      "latest_price": 25.06,
+      "industry_pe": 26.13,
+      "target_price_range": "26.31 - 28.82",
+      "position_suggest": "30%",
+      "holding_period": "中线 (1-3周)",
+      "analysis": {
+        "summary": "鸿路钢构 现价25.06，涨幅9.34%，评分85。",
+        "recommendation_reason": "估值合理 | 主力资金大幅流入 | 趋势确立 | 日振幅8.0% (活跃)",
+        "risk_level": "低风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 26.313,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "301175",
+      "name": "中科环保",
+      "price": 7.78,
+      "change_percent": 20.06,
+      "amplitude": 14.97,
+      "pe_ttm": 28.77,
+      "pb": 3.17,
+      "turnover_rate": 31.28,
+      "net_inflow": 67030496.0,
+      "industry": "环境治理",
+      "passed": true,
+      "score": 75,
+      "risk_level": "中风险",
+      "recommendation_reason": "估值合理 | 主力资金大幅流入 | 交投活跃 | 日振幅15.0% (活跃)",
+      "advice": {
+        "target_price_range": "8.17 - 8.95",
+        "position_suggest": "10-20%",
+        "holding_period": "短线 (3-5天)"
+      },
+      "concept": "环境治理",
+      "latest_price": 7.78,
+      "industry_pe": 28.77,
+      "target_price_range": "8.17 - 8.95",
+      "position_suggest": "10-20%",
+      "holding_period": "短线 (3-5天)",
+      "analysis": {
+        "summary": "中科环保 现价7.78，涨幅20.06%，评分75。",
+        "recommendation_reason": "估值合理 | 主力资金大幅流入 | 交投活跃 | 日振幅15.0% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 8.169,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "301317",
+      "name": "鑫磊股份",
+      "price": 56.0,
+      "change_percent": 18.27,
+      "amplitude": 19.85,
+      "pe_ttm": 17.4,
+      "pb": 6.54,
+      "turnover_rate": 42.32,
+      "net_inflow": 39886361.0,
+      "industry": "通用设备",
+      "passed": true,
+      "score": 75,
+      "risk_level": "中风险",
+      "recommendation_reason": "估值合理 | 主力资金大幅流入 | 交投活跃 | 日振幅19.9% (活跃)",
+      "advice": {
+        "target_price_range": "58.80 - 64.40",
+        "position_suggest": "10-20%",
+        "holding_period": "短线 (3-5天)"
+      },
+      "concept": "通用设备",
+      "latest_price": 56.0,
+      "industry_pe": 17.4,
+      "target_price_range": "58.80 - 64.40",
+      "position_suggest": "10-20%",
+      "holding_period": "短线 (3-5天)",
+      "analysis": {
+        "summary": "鑫磊股份 现价56.0，涨幅18.27%，评分75。",
+        "recommendation_reason": "估值合理 | 主力资金大幅流入 | 交投活跃 | 日振幅19.9% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 58.800000000000004,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "688308",
+      "name": "欧科亿",
+      "price": 72.07,
+      "change_percent": 9.41,
+      "amplitude": 17.78,
+      "pe_ttm": 167.87,
+      "pb": 4.44,
+      "turnover_rate": 10.95,
+      "net_inflow": 41535839.0,
+      "industry": "通用设备",
+      "passed": true,
+      "score": 75,
+      "risk_level": "中风险",
+      "recommendation_reason": "主力资金大幅流入 | 趋势确立 | 交投活跃 | 日振幅17.8% (活跃)",
+      "advice": {
+        "target_price_range": "75.67 - 82.88",
+        "position_suggest": "10-20%",
+        "holding_period": "短线 (3-5天)"
+      },
+      "concept": "通用设备",
+      "latest_price": 72.07,
+      "industry_pe": 167.87,
+      "target_price_range": "75.67 - 82.88",
+      "position_suggest": "10-20%",
+      "holding_period": "短线 (3-5天)",
+      "analysis": {
+        "summary": "欧科亿 现价72.07，涨幅9.41%，评分75。",
+        "recommendation_reason": "主力资金大幅流入 | 趋势确立 | 交投活跃 | 日振幅17.8% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 75.67349999999999,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "300442",
+      "name": "润泽科技",
+      "price": 102.17,
+      "change_percent": 17.71,
+      "amplitude": 16.27,
+      "pe_ttm": 26.62,
+      "pb": 12.33,
+      "turnover_rate": 9.23,
+      "net_inflow": 842928448.0,
+      "industry": "通信服务",
+      "passed": true,
+      "score": 75,
+      "risk_level": "中风险",
+      "recommendation_reason": "估值合理 | 主力资金大幅流入 | 交投活跃 | 日振幅16.3% (活跃)",
+      "advice": {
+        "target_price_range": "107.28 - 117.50",
+        "position_suggest": "10-20%",
+        "holding_period": "中线 (1-3周)"
+      },
+      "concept": "通信服务",
+      "latest_price": 102.17,
+      "industry_pe": 26.62,
+      "target_price_range": "107.28 - 117.50",
+      "position_suggest": "10-20%",
+      "holding_period": "中线 (1-3周)",
+      "analysis": {
+        "summary": "润泽科技 现价102.17，涨幅17.71%，评分75。",
+        "recommendation_reason": "估值合理 | 主力资金大幅流入 | 交投活跃 | 日振幅16.3% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 107.27850000000001,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "002286",
+      "name": "保龄宝",
+      "price": 11.61,
+      "change_percent": 10.05,
+      "amplitude": 11.56,
+      "pe_ttm": 24.73,
+      "pb": 2.0,
+      "turnover_rate": 9.83,
+      "net_inflow": 100257036.0,
+      "industry": "农产品加工",
+      "passed": true,
+      "score": 75,
+      "risk_level": "中风险",
+      "recommendation_reason": "估值合理 | 主力资金大幅流入 | 交投活跃 | 日振幅11.6% (活跃)",
+      "advice": {
+        "target_price_range": "12.19 - 13.35",
+        "position_suggest": "10-20%",
+        "holding_period": "中线 (1-3周)"
+      },
+      "concept": "农产品加工",
+      "latest_price": 11.61,
+      "industry_pe": 24.73,
+      "target_price_range": "12.19 - 13.35",
+      "position_suggest": "10-20%",
+      "holding_period": "中线 (1-3周)",
+      "analysis": {
+        "summary": "保龄宝 现价11.61，涨幅10.05%，评分75。",
+        "recommendation_reason": "估值合理 | 主力资金大幅流入 | 交投活跃 | 日振幅11.6% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 12.1905,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "002478",
+      "name": "常宝股份",
+      "price": 12.71,
+      "change_percent": 10.04,
+      "amplitude": 11.08,
+      "pe_ttm": 21.88,
+      "pb": 1.94,
+      "turnover_rate": 10.5,
+      "net_inflow": 88816549.0,
+      "industry": "特钢Ⅱ",
+      "passed": true,
+      "score": 75,
+      "risk_level": "中风险",
+      "recommendation_reason": "估值合理 | 主力资金大幅流入 | 交投活跃 | 日振幅11.1% (活跃)",
+      "advice": {
+        "target_price_range": "13.35 - 14.62",
+        "position_suggest": "10-20%",
+        "holding_period": "短线 (3-5天)"
+      },
+      "concept": "特钢Ⅱ",
+      "latest_price": 12.71,
+      "industry_pe": 21.88,
+      "target_price_range": "13.35 - 14.62",
+      "position_suggest": "10-20%",
+      "holding_period": "短线 (3-5天)",
+      "analysis": {
+        "summary": "常宝股份 现价12.71，涨幅10.04%，评分75。",
+        "recommendation_reason": "估值合理 | 主力资金大幅流入 | 交投活跃 | 日振幅11.1% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 13.345500000000001,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "002546",
+      "name": "新联电子",
+      "price": 10.48,
+      "change_percent": 9.97,
+      "amplitude": 10.7,
+      "pe_ttm": 12.25,
+      "pb": 2.33,
+      "turnover_rate": 10.71,
+      "net_inflow": 165908469.0,
+      "industry": "电网设备",
+      "passed": true,
+      "score": 75,
+      "risk_level": "中风险",
+      "recommendation_reason": "估值合理 | 主力资金大幅流入 | 交投活跃 | 日振幅10.7% (活跃)",
+      "advice": {
+        "target_price_range": "11.00 - 12.05",
+        "position_suggest": "10-20%",
+        "holding_period": "短线 (3-5天)"
+      },
+      "concept": "电网设备",
+      "latest_price": 10.48,
+      "industry_pe": 12.25,
+      "target_price_range": "11.00 - 12.05",
+      "position_suggest": "10-20%",
+      "holding_period": "短线 (3-5天)",
+      "analysis": {
+        "summary": "新联电子 现价10.48，涨幅9.97%，评分75。",
+        "recommendation_reason": "估值合理 | 主力资金大幅流入 | 交投活跃 | 日振幅10.7% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 11.004000000000001,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "300303",
+      "name": "聚飞光电",
+      "price": 9.3,
+      "change_percent": 20.0,
+      "amplitude": 20.0,
+      "pe_ttm": 46.84,
+      "pb": 3.51,
+      "turnover_rate": 26.79,
+      "net_inflow": 808580880.0,
+      "industry": "光学光电子",
+      "passed": true,
+      "score": 65,
+      "risk_level": "中风险",
+      "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅20.0% (活跃)",
+      "advice": {
+        "target_price_range": "9.77 - 10.70",
+        "position_suggest": "10-20%",
+        "holding_period": "短线 (3-5天)"
+      },
+      "concept": "光学光电子",
+      "latest_price": 9.3,
+      "industry_pe": 46.84,
+      "target_price_range": "9.77 - 10.70",
+      "position_suggest": "10-20%",
+      "holding_period": "短线 (3-5天)",
+      "analysis": {
+        "summary": "聚飞光电 现价9.3，涨幅20.0%，评分65。",
+        "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅20.0% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 9.765,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "301322",
+      "name": "绿通科技",
+      "price": 35.13,
+      "change_percent": 11.45,
+      "amplitude": 13.2,
+      "pe_ttm": 53.2,
+      "pb": 1.75,
+      "turnover_rate": 9.37,
+      "net_inflow": 16851954.0,
+      "industry": "摩托车及其他",
+      "passed": true,
+      "score": 65,
+      "risk_level": "中风险",
+      "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅13.2% (活跃)",
+      "advice": {
+        "target_price_range": "36.89 - 40.40",
+        "position_suggest": "10-20%",
+        "holding_period": "中线 (1-3周)"
+      },
+      "concept": "摩托车及其他",
+      "latest_price": 35.13,
+      "industry_pe": 53.2,
+      "target_price_range": "36.89 - 40.40",
+      "position_suggest": "10-20%",
+      "holding_period": "中线 (1-3周)",
+      "analysis": {
+        "summary": "绿通科技 现价35.13，涨幅11.45%，评分65。",
+        "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅13.2% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 36.886500000000005,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "600979",
+      "name": "广安爱众",
+      "price": 5.03,
+      "change_percent": 10.07,
+      "amplitude": 10.5,
+      "pe_ttm": 31.45,
+      "pb": 1.37,
+      "turnover_rate": 10.81,
+      "net_inflow": 219868429.0,
+      "industry": "电力",
+      "passed": true,
+      "score": 65,
+      "risk_level": "中风险",
+      "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅10.5% (活跃)",
+      "advice": {
+        "target_price_range": "5.28 - 5.78",
+        "position_suggest": "10-20%",
+        "holding_period": "短线 (3-5天)"
+      },
+      "concept": "电力",
+      "latest_price": 5.03,
+      "industry_pe": 31.45,
+      "target_price_range": "5.28 - 5.78",
+      "position_suggest": "10-20%",
+      "holding_period": "短线 (3-5天)",
+      "analysis": {
+        "summary": "广安爱众 现价5.03，涨幅10.07%，评分65。",
+        "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅10.5% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 5.2815,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "600744",
+      "name": "华银电力",
+      "price": 7.22,
+      "change_percent": 10.06,
+      "amplitude": 10.67,
+      "pe_ttm": 30.84,
+      "pb": 10.31,
+      "turnover_rate": 10.5,
+      "net_inflow": 608860450.0,
+      "industry": "电力",
+      "passed": true,
+      "score": 65,
+      "risk_level": "中风险",
+      "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅10.7% (活跃)",
+      "advice": {
+        "target_price_range": "7.58 - 8.30",
+        "position_suggest": "10-20%",
+        "holding_period": "短线 (3-5天)"
+      },
+      "concept": "电力",
+      "latest_price": 7.22,
+      "industry_pe": 30.84,
+      "target_price_range": "7.58 - 8.30",
+      "position_suggest": "10-20%",
+      "holding_period": "短线 (3-5天)",
+      "analysis": {
+        "summary": "华银电力 现价7.22，涨幅10.06%，评分65。",
+        "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅10.7% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 7.581,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "002283",
+      "name": "天润工业",
+      "price": 11.06,
+      "change_percent": 10.05,
+      "amplitude": 12.34,
+      "pe_ttm": 33.72,
+      "pb": 2.09,
+      "turnover_rate": 7.98,
+      "net_inflow": 81144234.0,
+      "industry": "汽车零部件",
+      "passed": true,
+      "score": 65,
+      "risk_level": "中风险",
+      "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅12.3% (活跃)",
+      "advice": {
+        "target_price_range": "11.61 - 12.72",
+        "position_suggest": "10-20%",
+        "holding_period": "中线 (1-3周)"
+      },
+      "concept": "汽车零部件",
+      "latest_price": 11.06,
+      "industry_pe": 33.72,
+      "target_price_range": "11.61 - 12.72",
+      "position_suggest": "10-20%",
+      "holding_period": "中线 (1-3周)",
+      "analysis": {
+        "summary": "天润工业 现价11.06，涨幅10.05%，评分65。",
+        "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅12.3% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 11.613000000000001,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "600875",
+      "name": "东方电气",
+      "price": 37.35,
+      "change_percent": 10.01,
+      "amplitude": 10.16,
+      "pe_ttm": 32.66,
+      "pb": 2.9,
+      "turnover_rate": 6.01,
+      "net_inflow": 633310128.0,
+      "industry": "其他电源设备Ⅱ",
+      "passed": true,
+      "score": 65,
+      "risk_level": "中风险",
+      "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅10.2% (活跃)",
+      "advice": {
+        "target_price_range": "39.22 - 42.95",
+        "position_suggest": "10-20%",
+        "holding_period": "中线 (1-3周)"
+      },
+      "concept": "其他电源设备Ⅱ",
+      "latest_price": 37.35,
+      "industry_pe": 32.66,
+      "target_price_range": "39.22 - 42.95",
+      "position_suggest": "10-20%",
+      "holding_period": "中线 (1-3周)",
+      "analysis": {
+        "summary": "东方电气 现价37.35，涨幅10.01%，评分65。",
+        "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅10.2% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 39.2175,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "603867",
+      "name": "新化股份",
+      "price": 36.48,
+      "change_percent": 10.01,
+      "amplitude": 10.19,
+      "pe_ttm": 32.16,
+      "pb": 2.71,
+      "turnover_rate": 11.73,
+      "net_inflow": 49463043.0,
+      "industry": "化学制品",
+      "passed": true,
+      "score": 65,
+      "risk_level": "中风险",
+      "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅10.2% (活跃)",
+      "advice": {
+        "target_price_range": "38.30 - 41.95",
+        "position_suggest": "10-20%",
+        "holding_period": "短线 (3-5天)"
+      },
+      "concept": "化学制品",
+      "latest_price": 36.48,
+      "industry_pe": 32.16,
+      "target_price_range": "38.30 - 41.95",
+      "position_suggest": "10-20%",
+      "holding_period": "短线 (3-5天)",
+      "analysis": {
+        "summary": "新化股份 现价36.48，涨幅10.01%，评分65。",
+        "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅10.2% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 38.303999999999995,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "603267",
+      "name": "鸿远电子",
+      "price": 64.85,
+      "change_percent": 10.01,
+      "amplitude": 10.47,
+      "pe_ttm": 50.54,
+      "pb": 3.41,
+      "turnover_rate": 6.24,
+      "net_inflow": 179108859.0,
+      "industry": "军工电子Ⅱ",
+      "passed": true,
+      "score": 65,
+      "risk_level": "中风险",
+      "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅10.5% (活跃)",
+      "advice": {
+        "target_price_range": "68.09 - 74.58",
+        "position_suggest": "10-20%",
+        "holding_period": "中线 (1-3周)"
+      },
+      "concept": "军工电子Ⅱ",
+      "latest_price": 64.85,
+      "industry_pe": 50.54,
+      "target_price_range": "68.09 - 74.58",
+      "position_suggest": "10-20%",
+      "holding_period": "中线 (1-3周)",
+      "analysis": {
+        "summary": "鸿远电子 现价64.85，涨幅10.01%，评分65。",
+        "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅10.5% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 68.0925,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "001389",
+      "name": "广合科技",
+      "price": 117.67,
+      "change_percent": 10.0,
+      "amplitude": 5.3,
+      "pe_ttm": 51.9,
+      "pb": 13.74,
+      "turnover_rate": 5.12,
+      "net_inflow": 132507159.0,
+      "industry": "元件",
+      "passed": true,
+      "score": 65,
+      "risk_level": "中风险",
+      "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅5.3% (活跃)",
+      "advice": {
+        "target_price_range": "123.55 - 135.32",
+        "position_suggest": "10-20%",
+        "holding_period": "中线 (1-3周)"
+      },
+      "concept": "元件",
+      "latest_price": 117.67,
+      "industry_pe": 51.9,
+      "target_price_range": "123.55 - 135.32",
+      "position_suggest": "10-20%",
+      "holding_period": "中线 (1-3周)",
+      "analysis": {
+        "summary": "广合科技 现价117.67，涨幅10.0%，评分65。",
+        "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅5.3% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 123.55350000000001,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "002463",
+      "name": "沪电股份",
+      "price": 85.36,
+      "change_percent": 10.0,
+      "amplitude": 9.23,
+      "pe_ttm": 42.98,
+      "pb": 10.87,
+      "turnover_rate": 7.21,
+      "net_inflow": 1552711056.0,
+      "industry": "元件",
+      "passed": true,
+      "score": 65,
+      "risk_level": "中风险",
+      "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅9.2% (活跃)",
+      "advice": {
+        "target_price_range": "89.63 - 98.16",
+        "position_suggest": "10-20%",
+        "holding_period": "中线 (1-3周)"
+      },
+      "concept": "元件",
+      "latest_price": 85.36,
+      "industry_pe": 42.98,
+      "target_price_range": "89.63 - 98.16",
+      "position_suggest": "10-20%",
+      "holding_period": "中线 (1-3周)",
+      "analysis": {
+        "summary": "沪电股份 现价85.36，涨幅10.0%，评分65。",
+        "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅9.2% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 89.628,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    },
+    {
+      "code": "600487",
+      "name": "亨通光电",
+      "price": 44.33,
+      "change_percent": 10.0,
+      "amplitude": 7.77,
+      "pe_ttm": 34.52,
+      "pb": 3.55,
+      "turnover_rate": 5.35,
+      "net_inflow": 1093243568.0,
+      "industry": "通信设备",
+      "passed": true,
+      "score": 65,
+      "risk_level": "中风险",
+      "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅7.8% (活跃)",
+      "advice": {
+        "target_price_range": "46.55 - 50.98",
+        "position_suggest": "10-20%",
+        "holding_period": "中线 (1-3周)"
+      },
+      "concept": "通信设备",
+      "latest_price": 44.33,
+      "industry_pe": 34.52,
+      "target_price_range": "46.55 - 50.98",
+      "position_suggest": "10-20%",
+      "holding_period": "中线 (1-3周)",
+      "analysis": {
+        "summary": "亨通光电 现价44.33，涨幅10.0%，评分65。",
+        "recommendation_reason": "主力资金大幅流入 | 交投活跃 | 日振幅7.8% (活跃)",
+        "risk_level": "中风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 46.5465,
+          "probability": "高"
+        },
+        "auction_strategy_925": "关注集合竞价量能，若高开且有承接可介入。"
+      }
+    }
+  ],
+  "hot_stocks": [
+    {
+      "code": "301373",
+      "name": "凌玮科技",
+      "price": 48.4,
+      "change_percent": 9.35,
+      "amplitude": 16.36,
+      "pe_ttm": 38.15,
+      "pb": 3.18,
+      "turnover_rate": 47.34,
+      "net_inflow": 33338816.0,
+      "industry": "化学制品",
+      "analysis_summary_suffix": "，日振幅 16.4%",
+      "passed": true,
+      "score": 85,
+      "risk_level": "中高风险",
+      "recommendation_reason": "小盘活跃 | 换手率高 | 极度活跃 | 主力资金介入 | 日振幅16.4% (API降级)",
+      "advice": {
+        "target_price_range": "47.43 - 50.82",
+        "position_suggest": "10% (短线)",
+        "holding_period": "超短线 (1-2天)"
+      },
+      "concept": "化学制品",
+      "industry_pe": 38.15,
+      "latest_price": 48.4,
+      "type": "hot_stock",
+      "analysis": {
+        "summary": "凌玮科技 (301373) 短线热门股，评分 85分，日振幅 16.4%。",
+        "recommendation_reason": "小盘活跃 | 换手率高 | 极度活跃 | 主力资金介入 | 日振幅16.4% (API降级)",
+        "risk_level": "中高风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 50.82,
+          "probability": "中高"
+        },
+        "auction_strategy_925": "关注开盘量能，若高开>2%且量比>5，可轻仓试错。"
+      }
+    },
+    {
+      "code": "603269",
+      "name": "海鸥股份",
+      "price": 13.63,
+      "change_percent": 9.74,
+      "amplitude": 10.55,
+      "pe_ttm": 61.61,
+      "pb": 4.42,
+      "turnover_rate": 14.64,
+      "net_inflow": 114933928.0,
+      "industry": "通用设备",
+      "analysis_summary_suffix": "，日振幅 10.6%",
+      "passed": true,
+      "score": 70,
+      "risk_level": "中高风险",
+      "recommendation_reason": "小盘活跃 | 换手率高 | 主力资金介入 | 日振幅10.6% (API降级)",
+      "advice": {
+        "target_price_range": "13.36 - 14.31",
+        "position_suggest": "10% (短线)",
+        "holding_period": "超短线 (1-2天)"
+      },
+      "concept": "通用设备",
+      "industry_pe": 61.61,
+      "latest_price": 13.63,
+      "type": "hot_stock",
+      "analysis": {
+        "summary": "海鸥股份 (603269) 短线热门股，评分 70分，日振幅 10.6%。",
+        "recommendation_reason": "小盘活跃 | 换手率高 | 主力资金介入 | 日振幅10.6% (API降级)",
+        "risk_level": "中高风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 14.31,
+          "probability": "中高"
+        },
+        "auction_strategy_925": "关注开盘量能，若高开>2%且量比>5，可轻仓试错。"
+      }
+    },
+    {
+      "code": "300044",
+      "name": "ST赛为",
+      "price": 8.15,
+      "change_percent": 9.25,
+      "amplitude": 11.66,
+      "pe_ttm": -86.97,
+      "pb": 86.57,
+      "turnover_rate": 7.75,
+      "net_inflow": 32811898.0,
+      "industry": "IT服务Ⅱ",
+      "analysis_summary_suffix": "，日振幅 11.7%",
+      "passed": true,
+      "score": 70,
+      "risk_level": "中高风险",
+      "recommendation_reason": "小盘活跃 | 换手率高 | 主力资金介入 | 日振幅11.7% (API降级)",
+      "advice": {
+        "target_price_range": "7.99 - 8.56",
+        "position_suggest": "10% (短线)",
+        "holding_period": "超短线 (1-2天)"
+      },
+      "concept": "IT服务Ⅱ",
+      "industry_pe": -86.97,
+      "latest_price": 8.15,
+      "type": "hot_stock",
+      "analysis": {
+        "summary": "ST赛为 (300044) 短线热门股，评分 70分，日振幅 11.7%。",
+        "recommendation_reason": "小盘活跃 | 换手率高 | 主力资金介入 | 日振幅11.7% (API降级)",
+        "risk_level": "中高风险",
+        "next_day_forecast": {
+          "trend": "看涨",
+          "target_price": 8.56,
+          "probability": "中高"
+        },
+        "auction_strategy_925": "关注开盘量能，若高开>2%且量比>5，可轻仓试错。"
+      }
+    }
+  ]
+}
